@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyJsonLib", "MyJsonLib\MyJsonLib.csproj", "{33E1D948-4796-4DCE-96D8-8CD7C059BB9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReflectionConsoleApp", "ReflectionConsoleApp\ReflectionConsoleApp.csproj", "{712182AE-D011-4DF2-A47A-5B73C94A2858}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33E1D948-4796-4DCE-96D8-8CD7C059BB9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33E1D948-4796-4DCE-96D8-8CD7C059BB9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33E1D948-4796-4DCE-96D8-8CD7C059BB9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33E1D948-4796-4DCE-96D8-8CD7C059BB9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{712182AE-D011-4DF2-A47A-5B73C94A2858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{712182AE-D011-4DF2-A47A-5B73C94A2858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{712182AE-D011-4DF2-A47A-5B73C94A2858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{712182AE-D011-4DF2-A47A-5B73C94A2858}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7AD8A929-CA6D-417E-BEC4-899263048C3E}
+	EndGlobalSection
+EndGlobal
